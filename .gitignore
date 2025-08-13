@@ -1,0 +1,6 @@
+# Ignore gcc each version path
+gcc-*/**
+
+# But I don't want to ignore build.sh files
+!gcc-*/build.sh
+
